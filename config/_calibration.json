@@ -1,0 +1,202 @@
+{
+    "leader_right": {
+        "type": "leader",
+        "robot.type": "so101_leader",
+        "port": "/dev/ttyACM3",
+        "file_path": "/home/jetson/.cache/huggingface/lerobot/calibration/teleoperators/so_leader/leader_right.json",
+        "calibration": {
+            "shoulder_pan": {
+                "id": 1,
+                "drive_mode": 0,
+                "homing_offset": -1547,
+                "range_min": 870,
+                "range_max": 3204
+            },
+            "shoulder_lift": {
+                "id": 2,
+                "drive_mode": 0,
+                "homing_offset": 89,
+                "range_min": 869,
+                "range_max": 3250
+            },
+            "elbow_flex": {
+                "id": 3,
+                "drive_mode": 0,
+                "homing_offset": 1105,
+                "range_min": 877,
+                "range_max": 3076
+            },
+            "wrist_flex": {
+                "id": 4,
+                "drive_mode": 0,
+                "homing_offset": -733,
+                "range_min": 962,
+                "range_max": 3266
+            },
+            "wrist_roll": {
+                "id": 5,
+                "drive_mode": 0,
+                "homing_offset": 1009,
+                "range_min": 0,
+                "range_max": 4095
+            },
+            "gripper": {
+                "id": 6,
+                "drive_mode": 0,
+                "homing_offset": -1658,
+                "range_min": 827,
+                "range_max": 2047
+            }
+        }
+    },
+    "leader_left": {
+        "type": "leader",
+        "robot.type": "so101_leader",
+        "port": "/dev/ttyACM2",
+        "file_path": "/home/jetson/.cache/huggingface/lerobot/calibration/teleoperators/so_leader/leader_left.json",
+        "calibration": {
+            "shoulder_pan": {
+                "id": 1,
+                "drive_mode": 0,
+                "homing_offset": -1027,
+                "range_min": 698,
+                "range_max": 3210
+            },
+            "shoulder_lift": {
+                "id": 2,
+                "drive_mode": 0,
+                "homing_offset": 746,
+                "range_min": 841,
+                "range_max": 3235
+            },
+            "elbow_flex": {
+                "id": 3,
+                "drive_mode": 0,
+                "homing_offset": 1670,
+                "range_min": 852,
+                "range_max": 3080
+            },
+            "wrist_flex": {
+                "id": 4,
+                "drive_mode": 0,
+                "homing_offset": -1750,
+                "range_min": 863,
+                "range_max": 3182
+            },
+            "wrist_roll": {
+                "id": 5,
+                "drive_mode": 0,
+                "homing_offset": -1861,
+                "range_min": 0,
+                "range_max": 4095
+            },
+            "gripper": {
+                "id": 6,
+                "drive_mode": 0,
+                "homing_offset": -2019,
+                "range_min": 1409,
+                "range_max": 2689
+            }
+        }
+    },
+    "follower_right": {
+        "type": "follower",
+        "robot.type": "so101_follower",
+        "port": "/dev/ttyACM1",
+        "file_path": "/home/jetson/.cache/huggingface/lerobot/calibration/robots/so_follower/follower_right.json",
+        "calibration": {
+            "shoulder_pan": {
+                "id": 1,
+                "drive_mode": 0,
+                "homing_offset": -1475,
+                "range_min": 856,
+                "range_max": 3375
+            },
+            "shoulder_lift": {
+                "id": 2,
+                "drive_mode": 0,
+                "homing_offset": -407,
+                "range_min": 853,
+                "range_max": 3192
+            },
+            "elbow_flex": {
+                "id": 3,
+                "drive_mode": 0,
+                "homing_offset": 1539,
+                "range_min": 942,
+                "range_max": 3134
+            },
+            "wrist_flex": {
+                "id": 4,
+                "drive_mode": 0,
+                "homing_offset": 1807,
+                "range_min": 862,
+                "range_max": 3174
+            },
+            "wrist_roll": {
+                "id": 5,
+                "drive_mode": 0,
+                "homing_offset": -199,
+                "range_min": 0,
+                "range_max": 4095
+            },
+            "gripper": {
+                "id": 6,
+                "drive_mode": 0,
+                "homing_offset": 721,
+                "range_min": 1727,
+                "range_max": 2466
+            }
+        }
+    },
+    "follower_left": {
+        "type": "follower",
+        "robot.type": "so101_follower",
+        "port": "/dev/ttyACM0",
+        "file_path": "/home/jetson/.cache/huggingface/lerobot/calibration/robots/so_follower/follower_left.json",
+        "calibration": {
+            "shoulder_pan": {
+                "id": 1,
+                "drive_mode": 0,
+                "homing_offset": -1506,
+                "range_min": 734,
+                "range_max": 3296
+            },
+            "shoulder_lift": {
+                "id": 2,
+                "drive_mode": 0,
+                "homing_offset": -1405,
+                "range_min": 843,
+                "range_max": 3220
+            },
+            "elbow_flex": {
+                "id": 3,
+                "drive_mode": 0,
+                "homing_offset": 992,
+                "range_min": 1000,
+                "range_max": 3208
+            },
+            "wrist_flex": {
+                "id": 4,
+                "drive_mode": 0,
+                "homing_offset": -1386,
+                "range_min": 560,
+                "range_max": 2876
+            },
+            "wrist_roll": {
+                "id": 5,
+                "drive_mode": 0,
+                "homing_offset": -1660,
+                "range_min": 0,
+                "range_max": 4095
+            },
+            "gripper": {
+                "id": 6,
+                "drive_mode": 0,
+                "homing_offset": 1996,
+                "range_min": 1618,
+                "range_max": 2384
+            }
+        }
+    }
+}

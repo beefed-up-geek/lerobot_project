@@ -1,0 +1,44 @@
+[
+    {
+        "type": "leader",
+        "alias": "leader_right",
+        "robot.type": "so101_leader",
+        "robot.port": "/dev/ttyACM3"
+    },
+    {
+        "type": "leader",
+        "alias": "leader_left",
+        "robot.type": "so101_leader",
+        "robot.port": "/dev/ttyACM2"
+    },
+    {
+        "type": "follower",
+        "alias": "follower_right",
+        "robot.type": "so101_follower",
+        "robot.port": "/dev/ttyACM1"
+    },
+    {
+        "type": "follower",
+        "alias": "follower_left",
+        "robot.type": "so101_follower",
+        "robot.port": "/dev/ttyACM0"
+    },
+    {
+        "type": "camera",
+        "alias": "camera_center",
+        "camera.port": "/dev/video6",
+        "camera.device": "USB Camera: USB Camera"
+    },
+    {
+        "type": "camera",
+        "alias": "camera_right",
+        "camera.port": "/dev/video3",
+        "camera.device": "Innomaker-U20CAM-720P  : Innoma"
+    },
+    {
+        "type": "camera",
+        "alias": "camera_left",
+        "camera.port": "/dev/video0",
+        "camera.device": "USB 2.0 Camera: USB Camera"
+    }
+]
